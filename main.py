@@ -1,6 +1,5 @@
 from pytubefix import YouTube
 from pytubefix.cli import on_progress
-from tkinter import filedialog, Tk
 
 print("Youtube Downloader")
 url = input("URL > ")
@@ -22,14 +21,4 @@ elif selection == 2:
 else:
     print("Por favor selecione uma opção válida")
 
-root = Tk()
-root.withdraw()
-root.attributes("-topmost", True)
-
-directorySelection = filedialog.askdirectory(title="Selecione uma pasta")
-
-if not directorySelection:
-    print("Cancelado")
-    exit()
-else:
-    ys.download(directorySelection)
+ys.download("./downloads")
